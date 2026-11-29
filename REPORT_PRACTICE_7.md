@@ -48,4 +48,5 @@
 https://github.com/Brainzesss/lab-onboarding-VarvaraMunina/pull/7
 
 ### 4.3. Скриншот зеленого статуса проверки (Checks) в Pull Request
-(здесь будет скриншот)
+<img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/96d15708-81b2-47ed-a981-bd7cce3114e5" />
+
