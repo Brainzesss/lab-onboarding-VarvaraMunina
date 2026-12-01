@@ -1,0 +1,235 @@
+Диагностика компьютера
+============================================
+--- Операционная система ---
+
+
+Caption : Майкрософт Windows 11 Домашняя
+Version : 10.0.26200
+
+
+
+--- Процессор ---
+
+
+Name : AMD Ryzen 7 7730U with Radeon Graphics         
+
+
+
+--- Оперативная память ---
+Всего памяти: 13 ГБ
+Свободно памяти: 4 ГБ
+--- Диск C ---
+Общий размер: 475 ГБ
+Свободно: 116 ГБ
+--- Установленные программы ---
+    DisplayName    REG_SZ    draw.io 32.4.1
+    DisplayName    REG_SZ    NEXTRP Launcher 2023.5.16
+    DisplayName    REG_SZ    BlueStacks App Player
+    DisplayName    REG_SZ    GTK3-Runtime Win64
+    DisplayName    REG_SZ    Genshin Impact
+    DisplayName    REG_SZ    HoYoPlay
+    DisplayName    REG_SZ    Microsoft Visual Studio 2010 Tools for Office Runtime (x64)
+    DisplayName    REG_SZ    Языковой пакет Microsoft Visual Studio 2010 Tools для среды выполнения Office (x64) - RUS
+    DisplayName    REG_SZ    PostgreSQL 18 
+    DisplayName    REG_SZ    Poppy Playtime
+    DisplayName    REG_SZ    Supermarket Together
+    DisplayName    REG_SZ    Avakin Life
+    DisplayName    REG_SZ    Bongo Cat
+    DisplayName    REG_SZ    Heartopia
+    DisplayName    REG_SZ    Counter-Strike 2
+    DisplayName    REG_SZ    Python 3.13.2 Standard Library (64-bit symbols)
+    DisplayName    REG_SZ    Python 3.13.2 Executables (64-bit symbols)
+    DisplayName    REG_SZ    Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219
+    DisplayName    REG_SZ    Python 3.13.2 Test Suite (64-bit debug)
+    DisplayName    REG_SZ    Microsoft Windows Application Compatibility Fix Database
+    DisplayName    REG_SZ    Python 3.13.2 Executables (64-bit debug)
+    DisplayName    REG_SZ    Python 3.13.2 Freethreaded Interpreter (64-bit debug)
+    DisplayName    REG_SZ    Python 3.13.2 Development Libraries (64-bit debug)
+    DisplayName    REG_SZ    Python 3.13.2 Add to Path (64-bit)
+    DisplayName    REG_SZ    Python 3.13.2 Core Interpreter (64-bit symbols)
+    DisplayName    REG_SZ    Happ - Proxy Utility 4.8.3(640)
+    DisplayName    REG_SZ    Xbox Service
+    DisplayName    REG_SZ    Python 3.13.2 Freethreaded Interpreter (64-bit symbols)
+    DisplayName    REG_SZ    Python 3.13.2 Test Suite (64-bit symbols)
+    DisplayName    REG_SZ    Python 3.13.2 pip Bootstrap (64-bit)
+    DisplayName    REG_SZ    Python 3.13.2 Executables (64-bit)
+    DisplayName    REG_SZ    Python 3.13.2 Core Interpreter (64-bit)
+    DisplayName    REG_SZ    Microsoft Visual C++ 2022 X64 Additional Runtime - 14.51.36247
+    DisplayName    REG_SZ    Python 3.13.2 Documentation (64-bit)
+    DisplayName    REG_SZ    Python 3.13.2 Development Libraries (64-bit)
+    DisplayName    REG_SZ    Python 3.13.2 Standard Library (64-bit)
+    DisplayName    REG_SZ    Python 3.13.2 Core Interpreter (64-bit debug)
+    DisplayName    REG_SZ    Microsoft Office Office 64-bit Components 2010
+    DisplayName    REG_SZ    Microsoft Office Shared 64-bit MUI (Russian) 2010
+    DisplayName    REG_SZ    Python 3.13.2 Standard Library (64-bit debug)
+    DisplayName    REG_SZ    Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.21005
+    DisplayName    REG_SZ    Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.51.36247
+    DisplayName    REG_SZ    Microsoft Visual Studio 2010 Tools for Office Runtime (x64)
+    DisplayName    REG_SZ    Python 3.13.2 Tcl/Tk Support (64-bit symbols)
+    DisplayName    REG_SZ    Microsoft Visual Studio 2010 Tools for Office Runtime (x64) Language Pack - RUS
+    DisplayName    REG_SZ    Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.21005
+    DisplayName    REG_SZ    Python 3.13.2 Tcl/Tk Support (64-bit)
+    DisplayName    REG_SZ    EA app
+    DisplayName    REG_SZ    Microsoft Update Health Tools
+    DisplayName    REG_SZ    Microsoft GameInput
+    DisplayName    REG_SZ    Python 3.13.2 Test Suite (64-bit)
+    DisplayName    REG_SZ    Python 3.13.2 Tcl/Tk Support (64-bit debug)
+    DisplayName    REG_SZ    Python 3.13.2 Freethreaded Interpreter (64-bit)
+    DisplayName    REG_SZ    avoVPN 1.5.0
+    DisplayName    REG_SZ    Canon Inkjet Printer/Scanner/Fax Extended Survey Program
+    DisplayName    REG_SZ    Google Chrome
+    DisplayName    REG_SZ    Copilot
+    DisplayName    REG_SZ    Microsoft Edge
+    DisplayName    REG_SZ    Среда выполнения Microsoft Edge WebView2 Runtime
+    DisplayName    REG_SZ    Microsoft Office 2010 shareware
+    DisplayName    REG_SZ    Microsoft Office профессиональный плюс 2010
+    DisplayName    REG_SZ    Steam
+    DisplayName    REG_SZ    TLauncher
+    DisplayName    REG_SZ    Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501
+    DisplayName    REG_SZ    Microsoft Visual C++ v14 Redistributable (x64) - 14.51.36247
+    DisplayName    REG_SZ    Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.21005
+    DisplayName    REG_SZ    RaceRoom Racing Experience Launcher
+    DisplayName    REG_SZ    Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030
+    DisplayName    REG_SZ    Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.51.36247
+    DisplayName    REG_SZ    Microsoft Visual C++ 2022 X86 Additional Runtime - 14.51.36247
+    DisplayName    REG_SZ    Microsoft Office Professional Plus 2010
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2956063) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2589318) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2589339) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Visio 2010 (KB4484376) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2589375) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB4462172) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft PowerPoint 2010 (KB4504702) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2553332) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2881029) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2791057) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB4022206) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2553313) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft InfoPath 2010 (KB2817369) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB3213631) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB4493143) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Word 2010 (KB4493218) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2880971) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB4092436) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft OneNote 2010 (KB3114885) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB4484455) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Access 2010 (KB4484385) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2850016) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Outlook 2010 (KB3114559) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB3114565) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB4461626) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Filter Pack 2.0 (KB3114879) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553140) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Publisher 2010 (KB4032216) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Excel 2010 (KB3017810) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB3054873) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2597087) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2589386) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB3054886) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553388) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB3055047) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft InfoPath 2010 (KB3114414) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2825640) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB4504739) 32-Bit Edition
+    DisplayName    REG_SZ    Definition Update for Microsoft Office 2010 (KB3115475) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB3191908) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2883019) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB4462187) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Visio Viewer 2010 (KB2999465) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2881030) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2589298) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB4461579) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Outlook Social Connector 2010 (KB2553308) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2589361) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Outlook 2010 (KB4493185) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft SharePoint Workspace 2010 (KB2760601) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB4504738) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB4022208) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Access MUI (Russian) 2010
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Excel MUI (Russian) 2010
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Excel 2010 (KB3017810) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2553491) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office PowerPoint MUI (Russian) 2010
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Excel 2010 (KB3017810) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft PowerPoint 2010 (KB4092435) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Publisher MUI (Russian) 2010
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Outlook MUI (Russian) 2010
+    DisplayName    REG_SZ    Security Update for Microsoft Outlook 2010 (KB4493185) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Word 2010 (KB4461625) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Word MUI (Russian) 2010
+    DisplayName    REG_SZ    Security Update for Microsoft Word 2010 (KB4461625) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Excel 2010 (KB3017810) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Proof (German) 2010
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB3203468) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Proof (English) 2010
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB3203468) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Proof (Russian) 2010
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB3203468) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Proof (Ukrainian) 2010
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB3203468) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2553332) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2553313) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft OneNote 2010 (KB3114885) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Filter Pack 2.0 (KB3114879) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB3054886) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft InfoPath 2010 (KB3114414) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB4461579) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft SharePoint Workspace 2010 (KB2760601) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Proofing (Russian) 2010
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office InfoPath MUI (Russian) 2010
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Shared MUI (Russian) 2010
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB4022206) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB4011610) 32-Bit Edition
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553140) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB3213626) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Excel 2010 (KB3017810) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft Office 2010 (KB2956076) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office OneNote MUI (Russian) 2010
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Security Update for Microsoft OneNote 2010 (KB3114885) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Office Groove MUI (Russian) 2010
+    DisplayName    REG_SZ    Update for Microsoft Office 2010 (KB2553347) 32-Bit Edition
+    DisplayName    REG_SZ    Service Pack 2 for Microsoft Office 2010 (KB2687455) 32-Bit Edition
+    DisplayName    REG_SZ    Microsoft Visual C++ v14 Redistributable (x86) - 14.51.36247
+    DisplayName    REG_SZ    Lenovo Aware
+    DisplayName    REG_SZ    Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.61030
+    DisplayName    REG_SZ    Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.61030
+    DisplayName    REG_SZ    Python Launcher
+    DisplayName    REG_SZ    Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219
+    DisplayName    REG_SZ    EA app
+    DisplayName    REG_SZ    Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501
+    DisplayName    REG_SZ    Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.21005
+Отчёт сохранён.
